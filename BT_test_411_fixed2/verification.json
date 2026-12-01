@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "bash_syntax_scripts": 5,
+  "mocked_OAR_submissions": 4,
+  "fold_routing_checked": 4,
+  "test_IDs_each_fold": 28,
+  "changed_checkpoint_rejected_before_inference": true,
+  "actual_server_jobs_submitted": 0,
+  "scope": "Synthetic checkpoint/protocol/routing checks. Numerical inference and I/O helpers copied unchanged from verified fixed2 training/export bundle. Model source validation is mocked in these fixture tests."
+}

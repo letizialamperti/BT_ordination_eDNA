@@ -1,0 +1,30 @@
+{
+  "1": {
+    "checkpoint_sha256": "64ce7b2ba5be6fc15b2fa191f476ababb39c8e06a753782b0f74c17325afe45c",
+    "config_sha256": "fe40cd2999a99b2caf6e53ee7315d4dc43fbaa10a83a6ddc7c74cb4ebcd2e794",
+    "roles_sha256": "f3a5ecadbac517a0d50f64ccb153a88b1f95e3db080dff311258a3975ceb98b0",
+    "generator_sha256": "1ff6fa5584998b6e805e39687cbdfa2a21eaf5006f82c54c52931eafed92acae",
+    "completed_epochs": 2
+  },
+  "2": {
+    "checkpoint_sha256": "eef17f80607068b96d7b76c739c708c97478c947f18a08a7044bc8ae7460bf02",
+    "config_sha256": "05538305c6238f412ebd5d0ea5e1af01d25523beebe1133b49992a56da706f95",
+    "roles_sha256": "544dcbf7ac01e164e0d52e1344c149a36886992f6b7f4de050846ee2307aac94",
+    "generator_sha256": "1ff6fa5584998b6e805e39687cbdfa2a21eaf5006f82c54c52931eafed92acae",
+    "completed_epochs": 2
+  },
+  "3": {
+    "checkpoint_sha256": "ec56cebc80157c037dd0010c6269a1c2592361e860ad4281a7a80ceadbb266d0",
+    "config_sha256": "3ce2f5d91426c5c6fe17f99b1a9e235beb29f94f699009596a7c29c70ab9c0cf",
+    "roles_sha256": "f8708d40eaf9f8f27b3c4c17cda2430d99ba86fce9da6d9087a378ad37a792a6",
+    "generator_sha256": "1ff6fa5584998b6e805e39687cbdfa2a21eaf5006f82c54c52931eafed92acae",
+    "completed_epochs": 2
+  },
+  "4": {
+    "checkpoint_sha256": "c059310df50489cf7d0a23c9e5a3ebe3009dfd02c5b6182c9302cda473df5bec",
+    "config_sha256": "b2d333e2a59ec87d3765f3707cbe35f7a089efdd69d2ff2f922547d1f7d018f5",
+    "roles_sha256": "66c34182381255a485ac226a6c87f15ba6e1275fe29de2516b64cbd1ef815a2b",
+    "generator_sha256": "1ff6fa5584998b6e805e39687cbdfa2a21eaf5006f82c54c52931eafed92acae",
+    "completed_epochs": 2
+  }
+}
